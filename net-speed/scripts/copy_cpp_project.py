@@ -2,6 +2,8 @@ import os
 import shutil
 import sys
 
+import utils.transport
+import utils.session
 def ignore_patterns(path, names):
     # Ignore compiled outputs, build directories, and IDE caches
     ignored = []
